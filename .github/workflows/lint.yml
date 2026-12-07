@@ -30,7 +30,15 @@ jobs:
         run: npm ci
 
       - name: ESLint
+        id: eslint
         run: npm run lint
+        continue-on-error: true
 
       - name: Prettier
+        id: prettier
         run: npm run format:check
+        continue-on-error: true
+
+      - name: Falhou alguma verificação
+        if: steps.eslint.outcome == 'failure' || steps.prettier.outcome == 'failure'
+        run: exit 1

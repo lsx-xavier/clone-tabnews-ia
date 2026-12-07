@@ -9,10 +9,15 @@ export default function Page() {
       <ConfettiOnLoad />
       <h1 className={styles.title}>Em construção</h1>
       <p className={styles.phrase}>
-        Estamos neste exato momento reconstruindo o TabNews, um lugar na internet para quem
-        trabalha com tecnologia e precisa consumir conteúdos com valor concreto.
+        Estamos neste exato momento reconstruindo o TabNews, um lugar na
+        internet para quem trabalha com tecnologia e precisa consumir conteúdos
+        com valor concreto.
       </p>
-      <Suspense fallback={<p className={styles.total}>Lendo o total de conteúdos publicados…</p>}>
+      <Suspense
+        fallback={
+          <p className={styles.total}>Lendo o total de conteúdos publicados…</p>
+        }
+      >
         <PublishedTotal />
       </Suspense>
       <a className={styles.link} href="https://www.tabnews.com.br">

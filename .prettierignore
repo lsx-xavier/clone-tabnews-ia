@@ -1,0 +1,13 @@
+# Ignore artifacts:
+build
+coverage
+
+# Generated
+next-env.d.ts
+
+# Lockfiles
+package-lock.json
+skills-lock.json
+
+# Vendored agent skills
+.agents

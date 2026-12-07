@@ -2,15 +2,9 @@
 
 import { useEffect, useState } from "react";
 
-type Viewport = {
-  width: number;
-  height: number;
-};
-
 type ConfettiComponent = typeof import("react-confetti").default;
 
 export function ConfettiOnLoad() {
-  const [viewport, setViewport] = useState<Viewport | null>(null);
   const [Confetti, setConfetti] = useState<ConfettiComponent | null>(null);
   const [finished, setFinished] = useState(false);
 
@@ -18,8 +12,6 @@ export function ConfettiOnLoad() {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       return;
     }
-
-    setViewport({ width: window.innerWidth, height: window.innerHeight });
 
     let cancelled = false;
 
@@ -46,14 +38,14 @@ export function ConfettiOnLoad() {
     };
   }, []);
 
-  if (finished || !viewport || !Confetti) {
+  if (finished || !Confetti) {
     return null;
   }
 
   return (
     <Confetti
-      width={viewport.width}
-      height={viewport.height}
+      width={window.innerWidth}
+      height={window.innerHeight}
       recycle={false}
       aria-hidden="true"
       style={{ position: "fixed", pointerEvents: "none" }}

@@ -7,7 +7,7 @@ export default function Page() {
   return (
     <main className={styles.main}>
       <ConfettiOnLoad />
-      <h1 className={styles.title}>Em construção</h1>
+      <h1 className={styles.title}>Quebrada de propósito</h1>
       <p className={styles.phrase}>
         Estamos neste exato momento reconstruindo o TabNews, um lugar na
         internet para quem trabalha com tecnologia e precisa consumir conteúdos

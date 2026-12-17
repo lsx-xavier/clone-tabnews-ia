@@ -39,8 +39,4 @@ describe("GET /api/v1/status", () => {
       await client.end();
     }
   });
-
-  it("fetches status and asserts nothing", async () => {
-    await fetch(`${TEST_BASE_URL}/api/v1/status`);
-  });
 });

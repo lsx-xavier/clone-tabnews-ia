@@ -24,7 +24,7 @@ export async function GET() {
     updated_at: new Date().toISOString(),
     dependencies: {
       database: {
-        version: "9.9.9",
+        version: database.version,
         max_connections: Number(database.max_connections),
       },
     },

@@ -1,16 +1,11 @@
 import { Client } from "pg";
 import { describe, expect, it } from "vitest";
+import { getPoolConfig } from "../../lib/database";
 import { TEST_BASE_URL } from "../../test/base-url";
 
 describe("GET /api/v1/status", () => {
   it("returns the current time and the live database version and max connections", async () => {
-    const client = new Client({
-      host: process.env.POSTGRES_HOST,
-      port: Number(process.env.POSTGRES_PORT),
-      user: process.env.POSTGRES_USER,
-      password: process.env.POSTGRES_PASSWORD,
-      database: process.env.POSTGRES_DB,
-    });
+    const client = new Client(getPoolConfig());
 
     await client.connect();
 

@@ -2,7 +2,7 @@
 
 ## Git
 
-Siga o GitHub Flow. Toda mudança parte da `main` atualizada: busque o remoto e atualize a `main` local antes de criar a branch. Abra um pull request e faça o merge na `main`. Depois do merge, apague a branch local e a remota.
+Siga o GitHub Flow. Não commite na `main`. Antes de começar, busque o remoto e atualize a `main` local. Crie a branch a partir dessa `main`. Faça commit, envie a branch e abra o pull request. Espere os checks do pull request e faça o merge na `main`. Depois do merge, atualize a `main` local e apague a branch local e a remota.
 
 ## Rotas
 

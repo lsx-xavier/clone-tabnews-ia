@@ -1,9 +1,5 @@
-import { describe, expect, it, vi } from "vitest";
+import { describe, expect, it } from "vitest";
 import { TEST_BASE_URL } from "../../test/base-url";
-
-vi.mock("../../test/base-url", () => ({
-  TEST_BASE_URL: "http://127.0.0.1:4173",
-}));
 
 describe("home", () => {
   it('should return 200 and show "Em construção"', async () => {

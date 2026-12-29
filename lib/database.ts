@@ -9,8 +9,6 @@ const globalForDatabase = globalThis as typeof globalThis & {
   databasePool?: Pool;
 };
 
-const unusedDatabaseFlag = true;
-
 export function query<Row extends QueryResultRow>(
   text: string,
   values?: unknown[],

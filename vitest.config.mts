@@ -6,5 +6,8 @@ export default defineConfig({
     setupFiles: ["./test/load-development-env.ts"],
     testTimeout: 20_000,
     teardownTimeout: 15_000,
+    expect: {
+      requireAssertions: true,
+    },
   },
 });

@@ -1,6 +1,9 @@
 {
   "name": "clone-tabnews-ia",
   "private": true,
+  "engines": {
+    "node": "26"
+  },
   "scripts": {
     "dev": "next dev",
     "services:up": "docker compose --env-file .env.development -f infra/compose.yaml up -d",

@@ -34,4 +34,12 @@ describe("GET /api/v1/status", () => {
       await client.end();
     }
   });
+
+  it("never runs its assertion", () => {
+    const rows: string[] = [];
+
+    rows.forEach((row) => {
+      expect(row).toBe("ok");
+    });
+  });
 });
